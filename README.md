@@ -1,23 +1,28 @@
-# Student Automation System (Java Swing)
+# Student Automation System (Java Swing & OOP)
 
-A role-based student automation project that supports course and attendance tracking with separate interfaces for teachers and students.
+A desktop-based student automation system developed using **Java Swing**.  
+The application supports **multiple user roles** (Student / Teacher) and includes **course management** and **attendance tracking** features.
 
 ## Features
-- Login screen with role selection (Teacher / Student)
-- Course creation and enrollment logic
-- Attendance records (present/absent)
-- Separate screens for Teacher and Student actions
+- Swing-based graphical user interface (GUI)
+- Role-based structure (Student / Teacher)
+- Course management (create / list / manage)
+- Attendance tracking (present / absent records)
+- OOP design with class hierarchy (encapsulation, inheritance)
 
 ## Tech Stack
 - Java
-- Java Swing (GUI)
-- OOP (abstract base user + role-based classes)
+- Java Swing
+- Object-Oriented Programming (OOP)
 
 ## How to Run
-Start the application from:
-- `GirisEkrani.java` (contains the main method)
+1. Open the project in your IDE (NetBeans / IntelliJ / Eclipse).
+2. Run:
+   - `GirisEkrani.java` (contains the `main` method)
 
-## What I Practiced
-- Building a desktop GUI with Swing
-- Modeling real-world entities (User/Student/Teacher/Course/Attendance)
-- Applying OOP principles in a multi-class project
+## Project Structure
+- `Kullanici` (base/abstract user model)
+- `Ogrenci` and `Ogretmen` (role-based classes)
+- `Ders` (course model)
+- `DevamsizlikKaydi` (attendance record model)
+- `GirisEkrani`, `OgrenciEkrani`, `OgretmenEkrani` (Swing UI screens)
